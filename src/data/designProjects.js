@@ -18,21 +18,6 @@ export const graphicProjects = [
     ],
     tools: ["Figma", "Illustrator", "AffinityDesigner"],
   },
-  {
-    id: "greco",
-    title: "Greco Snack",
-    description: "Rediseño de identidad visual para una marca.",
-    image: "/projects/GrecoSnack/cover.webp",
-    category: "Branding",
-    gallery: [
-      "/projects/GrecoSnack/cover.webp",
-      "/projects/GrecoSnack/01.webp",
-      "/projects/GrecoSnack/02.webp",
-      "/projects/GrecoSnack/03.webp",
-      "/projects/GrecoSnack/04.webp",
-    ],
-    tools: ["Illustrator", "AffinityDesigner"],
-  },
   // {
   //   id: "Lynx",
   //   title: "Lynx Seguros",
@@ -48,10 +33,10 @@ export const graphicProjects = [
     id: "myTravel",
     title: "myTravel",
     description: "Diseño de identidad visual para una marca.",
-    image: "/projects/MyTravel/cover.webp",
+    image: "/projects/myTravel.webp",
     category: ["Diseño UI/UX", "Diseño Web"],
     gallery: [
-      "/projects/MyTravel/cover.webp",
+      "/projects/myTravel.webp",
       "/projects/MyTravel/01-antes.webp",
       "/projects/MyTravel/02-diagrama.webp",
       "/projects/MyTravel/03-design-system.webp",
@@ -85,5 +70,31 @@ export const graphicProjects = [
       "/projects/Beauty/02.webp",
     ],
     tools: ["Photoshop"],
+  },
+  {
+    id: "santini",
+    title: "Santini - Christmas Time",
+    description: "Diseño de portada para catálogo comercial de temporada navideña, desarrollado como proyecto académico.",
+    image: "/projects/santini/cover.webp",
+    category: ["Academico"],
+    gallery: [
+      "/projects/santini/cover.webp",
+      // "/projects/santini/01.webp",
+      // "/projects/santini/02.webp",
+    ],
+    tools: ["Photoshop"],
+  },
+  {
+    id: "movieposter",
+    title: "Movie Poster Tipográfico",
+    description: "Diseño de un cartel tipográfico para dos películas, con un enfoque en la composición visual y la legibilidad del texto usando tipografía.",
+    image: "/projects/moviePoster/cover.webp",
+    category: ["Academico"],
+    gallery: [
+      "/projects/moviePoster/cover.webp",
+      /* "/projects/moviePoster/01.webp",
+      "/projects/moviePoster/02.webp", */
+    ],
+    tools: ["Illustrator"],
   }
 ];

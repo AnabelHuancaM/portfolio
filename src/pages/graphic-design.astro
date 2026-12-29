@@ -16,9 +16,13 @@ import AboutMe from "../components/Design/AboutMe.astro";
 
 <DesignLayout title="Diseño gráfico | Anabel Huanca Moreano">
 	<main>
-		<SectionContainer class="py-16 pb-24 md:py-36">
-			<Hero />
-		</SectionContainer>
+		<div class="graphic-hero">
+			<SectionContainer class="py-16 pb-24 md:py-36">
+				<div class="graphic-hero-content">
+					<Hero />
+				</div>
+			</SectionContainer>
+		</div>
 
 		<SectionContainer id="proyectos">
 			<h2 class="text-2xl font-bold mb-8 flex gap-x-3 items-center">
@@ -44,6 +48,38 @@ import AboutMe from "../components/Design/AboutMe.astro";
 				<AboutMe/>
 		</SectionContainer>
 	</section>
-
 	</main>
 </DesignLayout>
+
+<style>
+	.graphic-hero {
+		position: relative;
+		isolation: isolate;
+	}
+
+	.graphic-hero-content {
+		position: relative;
+		z-index: 1;
+	}
+
+	@media (min-width: 768px) {
+		.graphic-hero::before {
+			content: "";
+			position: absolute;
+			inset: 0 0 0 auto;
+			z-index: 0;
+			width: 35%;
+			pointer-events: none;
+			background-image:
+				linear-gradient(
+					90deg,
+					var(--bg) 0%,
+					color-mix(in srgb, var(--bg) 82%, transparent) 25%,
+					transparent 70%
+				),
+				url("/banner1.jpg");
+			background-position: top right;
+			background-size: cover;
+		}
+	}
+</style>

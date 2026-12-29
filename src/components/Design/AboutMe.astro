@@ -1,10 +1,13 @@
 ---
 import IllustratorIcon from "../../components/icons/illustrator.astro";
 import FigmaIcon from "../../components/icons/figma.astro";
-import AffinityDesignIcon from "../../components/icons/affinitydesign.astro";
 import CanvaIcon from "../../components/icons/canva.astro";
 import WordpressIcon from "../../components/icons/wordpress.astro";
 import ElementorIcon from "../../components/icons/elementor.astro";
+import PhotoshopIcon from "../../components/icons/photoshop.astro";
+import ClaudeIcon  from "../../components/icons/claude.astro";
+import AffinityPhotoIcon from "../../components/icons/affinity_photo.astro";
+import AffinityDesignerIcon from "../../components/icons/affinity_designer.astro";
 
 const personalImageAlt = "Anabel";
 const avatarUrl = import.meta.env.PUBLIC_AVATAR_URL || "/perfil.jpg";
@@ -76,11 +79,14 @@ const albums = [
           <div class="flex flex-wrap gap-4 my-5">
               <FigmaIcon class="size-10" />
               <IllustratorIcon class="size-10" />
-              <AffinityDesignIcon class="size-10" />
+              <PhotoshopIcon class="size-10" />
               <CanvaIcon class="size-10" />
               <WordpressIcon class="size-10" />
               <ElementorIcon class="size-10" />
-          </div>
+              <ClaudeIcon class="size-10" />
+              <AffinityPhotoIcon class="size-10" />
+              <AffinityDesignerIcon class="size-10" />
+            </div>
       </article>
 
       <!-- Tarjeta inferior derecha -->
@@ -90,4 +96,3 @@ const albums = [
           ))}
         </div>
       </div>
-  </div>

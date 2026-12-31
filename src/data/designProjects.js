@@ -91,9 +91,11 @@ export const graphicProjects = [
     image: "/projects/moviePoster/cover.webp",
     category: ["Academico"],
     gallery: [
-      "/projects/moviePoster/cover.webp",
-      /* "/projects/moviePoster/01.webp",
-      "/projects/moviePoster/02.webp", */
+      "/projects/moviePoster/1.webp",
+      "/projects/moviePoster/2.webp",
+      "/projects/moviePoster/3.webp",
+      "/projects/moviePoster/4.webp",
+      "/projects/moviePoster/5.webp",
     ],
     tools: ["Illustrator"],
   }
